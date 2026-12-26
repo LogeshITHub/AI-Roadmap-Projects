@@ -1,0 +1,3 @@
+# Offline mode: standard library only.
+# Optional for LLM planner:
+# openai>=1.30

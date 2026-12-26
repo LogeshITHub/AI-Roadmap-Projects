@@ -1,0 +1,6 @@
+numpy>=1.24
+scikit-learn>=1.3
+
+# Optional (uncomment or install separately):
+# sentence-transformers>=2.6      # semantic embeddings (MiniLM)
+# openai>=1.30                    # LLM generation with OPENAI_API_KEY

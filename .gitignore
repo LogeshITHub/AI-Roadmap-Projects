@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+node_modules/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.pkl
+*.h5
+.DS_Store
+Thumbs.db

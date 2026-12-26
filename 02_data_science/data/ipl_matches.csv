@@ -1,0 +1,30 @@
+match_id,season,team1,team2,winner,toss_winner,toss_decision,venue,runs_team1,runs_team2,player_of_match
+1,2020,CSK,MI,MI,CSK,bat,Wankhede Stadium,162,166,KA Pollard
+2,2020,RCB,SRH,SRH,RCB,field,Chinnaswamy Stadium,170,174,DA Warner
+3,2020,KKR,DC,KKR,KKR,bat,Eden Gardens,194,178,SP Narine
+4,2020,RR,KXIP,KXIP,RR,bat,Sawai Mansingh Stadium,158,161,KL Rahul
+5,2020,MI,DC,MI,MI,field,Wankhede Stadium,182,176,KA Pollard
+6,2020,SRH,CSK,CSK,SRH,bat,Rajiv Gandhi Stadium,150,154,SR Watson
+7,2020,DC,RR,RR,RR,field,Eden Gardens,165,168,R Pant
+8,2020,KXIP,RCB,KXIP,KXIP,bat,Chinnaswamy Stadium,185,179,KL Rahul
+9,2021,CSK,DC,CSK,DC,field,Wankhede Stadium,188,172,R Gaikwad
+10,2021,MI,KKR,KKR,MI,bat,Wankhede Stadium,152,155,AD Russell
+11,2021,SRH,RCB,RCB,SRH,field,Chinnaswamy Stadium,160,163,AB de Villiers
+12,2021,RR,KXIP,RR,RR,bat,Sawai Mansingh Stadium,175,170,JC Buttler
+13,2021,DC,MI,DC,DC,field,Eden Gardens,168,162,R Pant
+14,2021,KKR,CSK,CSK,KKR,field,Wankhede Stadium,171,174,F du Plessis
+15,2021,RCB,SRH,RCB,RCB,bat,Chinnaswamy Stadium,190,180,V Kohli
+16,2021,KXIP,RR,KXIP,RR,field,Sawai Mansingh Stadium,166,164,MA Agarwal
+17,2022,CSK,KKR,KKR,CSK,bat,Wankhede Stadium,155,158,AD Russell
+18,2022,MI,RR,RR,MI,field,Wankhede Stadium,160,164,JC Buttler
+19,2022,RCB,DC,RCB,RCB,bat,Chinnaswamy Stadium,180,174,V Kohli
+20,2022,SRH,KKR,SRH,SRH,field,Rajiv Gandhi Stadium,170,168,A Markram
+21,2022,DC,MI,DC,MI,field,Eden Gardens,175,170,R Pant
+22,2022,RR,CSK,RR,RR,bat,Sawai Mansingh Stadium,182,178,JC Buttler
+23,2023,CSK,MI,CSK,MI,field,Wankhede Stadium,176,172,R Gaikwad
+24,2023,RCB,KKR,KKR,RCB,bat,Chinnaswamy Stadium,185,188,AD Russell
+25,2023,SRH,DC,SRH,SRH,bat,Rajiv Gandhi Stadium,178,172,A Markram
+26,2023,RR,RCB,RR,RCB,field,Sawai Mansingh Stadium,168,166,JC Buttler
+27,2023,KKR,CSK,CSK,KKR,field,Eden Gardens,170,174,R Gaikwad
+28,2023,MI,SRH,MI,SRH,field,,190,184,SA Yadav
+3,2020,KKR,DC,KKR,KKR,bat,Eden Gardens,194,178,SP Narine
